@@ -19,5 +19,5 @@ User management is performed only by a SECURITYADMIN. Six levels of security ass
 
 Files uploaded
 
-1. Roles_Creation.sql - Create Roles and users with hierarchal role security
+1. Roles_Creation.sql - Create Roles and users with hierarchical role security
 1. Database_Security.sql - Assign role based security access to database, warehouse, tables and views
